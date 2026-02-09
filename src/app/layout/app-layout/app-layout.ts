@@ -1,11 +1,15 @@
 import { Component } from '@angular/core';
+import { RouterOutlet } from '@angular/router';
+import { HeaderComponent } from '../header/header';
 
 @Component({
   selector: 'app-app-layout',
-  imports: [],
+  standalone: true,
+  imports: [
+    RouterOutlet,
+    HeaderComponent
+  ],
   templateUrl: './app-layout.html',
-  styleUrl: './app-layout.css',
+  styleUrls: ['./app-layout.css']
 })
-export class AppLayout {
-
-}
+export class AppLayout {}
