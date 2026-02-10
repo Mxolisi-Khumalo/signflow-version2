@@ -1,7 +1,5 @@
-/* You can add global styles to this file, and also import other style files */
-/* PrimeNG Core */
-@import "primeng/resources/themes/lara-light-blue/theme.css";
-@import "primeng/resources/primeng.css";
+/* PrimeNG v21 Theme */
+/* @import "@primeng/themes/lara-light-blue/theme.css"; */
 
 /* PrimeFlex */
 @import "primeflex/primeflex.css";
@@ -9,11 +7,12 @@
 /* PrimeIcons */
 @import "primeicons/primeicons.css";
 
-/* Global App Styling */
+/* Global Styles */
 html, body {
   margin: 0;
   padding: 0;
   height: 100%;
-  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Arial, sans-serif;
   background-color: #f8f9fb;
 }
